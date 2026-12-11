@@ -1,0 +1,272 @@
+[
+  {
+    "id": "card-01",
+    "category": "communication",
+    "mode": "conversation",
+    "title": "Escuchar antes de responder",
+    "instructions": "Cuéntale al grupo cómo llegar de una plaza a una tienda. Puedes inventar el camino. Otra persona lo repite con sus palabras y tú aclaras lo que falte.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué parte del camino hizo falta aclarar?"
+  },
+  {
+    "id": "card-02",
+    "category": "communication",
+    "mode": "conversation",
+    "title": "Una petición clara",
+    "instructions": "Imagina que estás leyendo y hay mucho ruido. ¿Cómo pedirías que bajen el volumen? Escuchen otra forma de pedirlo.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué frase les dejó más claro lo que se pedía?"
+  },
+  {
+    "id": "card-03",
+    "category": "communication",
+    "mode": "challenge",
+    "title": "El dibujo imposible",
+    "instructions": "El jugador del turno imagina una figura sencilla y la describe sin nombrarla. Una persona la dibuja en papel o en el aire; al final comparan lo imaginado y lo realizado.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué instrucciones ayudaron más y cuáles podían mejorarse?"
+  },
+  {
+    "id": "card-04",
+    "category": "communication",
+    "mode": "challenge",
+    "title": "Sin decirlo",
+    "instructions": "Piensa en algo que haces en casa y muéstralo con gestos. El resto trata de adivinar qué estás haciendo.",
+    "durationSeconds": 90,
+    "reflection": "¿Qué gesto les dio la pista?"
+  },
+  {
+    "id": "card-05",
+    "category": "communication",
+    "mode": "collaborative",
+    "title": "Instrucciones en cadena",
+    "instructions": "Quien tiene el turno inventa tres acciones en secreto. Se las pasa a la persona de al lado en voz baja o por escrito. Cada quien le pasa a la siguiente lo que entendió. Al final, la primera y la última persona comparan sus mensajes.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué cambió entre el primer mensaje y el último?"
+  },
+  {
+    "id": "card-06",
+    "category": "empathy",
+    "mode": "conversation",
+    "title": "En otros zapatos",
+    "instructions": "Imagina que alguien llega tarde y se queda callado. Piensa en dos cosas que le podrían haber pasado. Escucha una idea más del grupo.",
+    "durationSeconds": 120,
+    "reflection": "¿Cuál de las ideas no se te había ocurrido?"
+  },
+  {
+    "id": "card-07",
+    "category": "empathy",
+    "mode": "conversation",
+    "title": "Ayudar sin asumir",
+    "instructions": "Alguien está armando un rompecabezas y se atasca. ¿Qué le dirías para saber si quiere una pista, ayuda o seguir por su cuenta? Prueben dos formas de preguntarlo.",
+    "durationSeconds": 120,
+    "reflection": "¿Con cuál pregunta le sería más fácil decir lo que quiere?"
+  },
+  {
+    "id": "card-08",
+    "category": "empathy",
+    "mode": "challenge",
+    "title": "Cambia de perspectiva",
+    "instructions": "Tú quieres poner música y otra persona quiere leer en el mismo lugar. Cada quien dice qué quiere hacer y por qué. Cambien de papel e inténtenlo otra vez.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué entendiste mejor al cambiar de papel?"
+  },
+  {
+    "id": "card-09",
+    "category": "empathy",
+    "mode": "collaborative",
+    "title": "Una tarde para todos",
+    "instructions": "Por turnos, digan qué les gustaría hacer en una tarde libre. Armen un plan que incluya algo que le guste a cada persona. Por ejemplo, si alguien quiere caminar y otra persona quiere charlar, pueden dar una vuelta mientras conversan.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué idea de otra persona les gustó sumar al plan?"
+  },
+  {
+    "id": "card-10",
+    "category": "empathy",
+    "mode": "collaborative",
+    "title": "Alguien nuevo en el grupo",
+    "instructions": "Alguien llega por primera vez al grupo. Cada quien propone una forma de darle la bienvenida. Pueden presentarse o hacerle un lugar en el juego. Elijan dos ideas.",
+    "durationSeconds": 150,
+    "reflection": "¿Cuál de sus ideas les gustaría si fueran la persona nueva?"
+  },
+  {
+    "id": "card-11",
+    "category": "creativity",
+    "mode": "conversation",
+    "title": "¿Y si fuera diferente?",
+    "instructions": "Imaginen que la biblioteca abre hoy sin libros. Cada quien propone algo que podrían hacer allí. Junten dos ideas. Por ejemplo, pueden contar historias y hacer dibujos sobre lo que escucharon.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué tomaron de cada idea?"
+  },
+  {
+    "id": "card-12",
+    "category": "creativity",
+    "mode": "challenge",
+    "title": "Fuera de la caja",
+    "instructions": "El jugador del turno elige un objeto común, como una cuchara. Todos proponen usos imaginarios, seguros y diferentes. Intenten llegar a diez sin descartar ideas demasiado pronto.",
+    "durationSeconds": 90,
+    "reflection": "¿Cuál fue el uso más curioso que se les ocurrió?"
+  },
+  {
+    "id": "card-13",
+    "category": "creativity",
+    "mode": "challenge",
+    "title": "Invento exprés",
+    "instructions": "Elige dos objetos y júntalos en un invento. Por ejemplo, un vaso con reloj podría avisarte cuándo tomar agua. Cuenta para qué sirve tu invento y pide al grupo una idea para mejorarlo.",
+    "durationSeconds": 120,
+    "reflection": "¿Para qué les serviría ese invento en un día cualquiera?"
+  },
+  {
+    "id": "card-14",
+    "category": "creativity",
+    "mode": "collaborative",
+    "title": "Historia sin guion",
+    "instructions": "El jugador inicia una historia con una frase. Cada persona añade una frase que conecte con lo anterior. Si alguien prefiere pasar, se continúa sin presión. Construyan un final entre todos.",
+    "durationSeconds": 180,
+    "reflection": "¿Cómo logramos aceptar y ampliar las ideas de otros?"
+  },
+  {
+    "id": "card-15",
+    "category": "creativity",
+    "mode": "collaborative",
+    "title": "Soluciones imposibles",
+    "instructions": "Imaginen que tienen que pasar diez pelotas de una mesa a otra sin usar bolsas. Cada quien propone cómo hacerlo. Junten dos ideas, como usar una rampa de cartón y una caja para recoger las pelotas.",
+    "durationSeconds": 150,
+    "reflection": "¿Qué salió al juntar dos ideas?"
+  },
+  {
+    "id": "card-16",
+    "category": "teamwork",
+    "mode": "conversation",
+    "title": "Lo que aportamos",
+    "instructions": "Imaginen que van a organizar un paseo. ¿Preferirías llevar el agua, buscar la ruta o avisar la hora? Escucha qué elegiría otra persona.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué se haría más fácil con las tareas que eligieron?"
+  },
+  {
+    "id": "card-17",
+    "category": "teamwork",
+    "mode": "challenge",
+    "title": "Mismo ritmo",
+    "instructions": "Inventen tres gestos en orden. Quien tiene el turno los muestra y el grupo intenta hacerlos al mismo tiempo. También pueden usar palabras o sonidos.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué les ayudó a seguir el ritmo?"
+  },
+  {
+    "id": "card-18",
+    "category": "teamwork",
+    "mode": "challenge",
+    "title": "Dos ideas, un objetivo",
+    "instructions": "Tú y otra persona piensen, por separado, cómo decorar una mesa con cosas que ya tienen. En un minuto, armen una idea que tenga algo de las dos.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué conservaron de cada idea?"
+  },
+  {
+    "id": "card-19",
+    "category": "teamwork",
+    "mode": "collaborative",
+    "title": "La isla desierta",
+    "instructions": "Van a una isla y solo pueden llevar tres cosas. Pueden escoger entre agua, cuerda, linterna, manta, olla, mapa, lona y radio. Cada quien dice qué llevaría y por qué. Elijan tres entre todos.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué razón les ayudó a escoger las tres cosas?"
+  },
+  {
+    "id": "card-20",
+    "category": "teamwork",
+    "mode": "collaborative",
+    "title": "Construcción compartida",
+    "instructions": "Imaginen que hay un charco gigante y necesitan cruzarlo. Quien tiene el turno propone con qué haría un puente, como tablas o piedras. Cada persona suma una idea para que el puente quede firme. Cuenten cómo quedaría.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué ideas del grupo quedaron en el puente?"
+  },
+  {
+    "id": "card-21",
+    "category": "leadership",
+    "mode": "conversation",
+    "title": "Liderar sin mandar",
+    "instructions": "Te toca escoger un juego y alguien propone otro. ¿Qué le preguntarías para entender su idea? Conversen sobre cómo elegirían un juego entre todos.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué pregunta ayudó a que se escucharan las dos ideas?"
+  },
+  {
+    "id": "card-22",
+    "category": "leadership",
+    "mode": "conversation",
+    "title": "Gracias por ayudar",
+    "instructions": "Imaginen que prepararon una merienda. Alguien sirvió la comida y otra persona limpió cuando ya se habían ido los demás. ¿Cómo le darían las gracias a cada quien?",
+    "durationSeconds": 90,
+    "reflection": "¿Qué ayuda era más fácil pasar por alto?"
+  },
+  {
+    "id": "card-23",
+    "category": "leadership",
+    "mode": "challenge",
+    "title": "Cambio de capitán",
+    "instructions": "Quien tiene el turno pregunta qué llevarían a un picnic. Luego elige a alguien y le cuenta en una frase lo que propuso el grupo. Esa persona toma la palabra y les ayuda a elegir dónde hacer el picnic.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué le ayudó a la segunda persona a seguir con el plan?"
+  },
+  {
+    "id": "card-24",
+    "category": "leadership",
+    "mode": "challenge",
+    "title": "¿Qué hacemos ahora?",
+    "instructions": "Imaginen que el grupo tiene un rato libre. Pueden charlar, dibujar o jugar a la mímica. Quien tiene el turno escucha a cada persona y propone un plan que les sirva a todos.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué les ayudó a elegir entre las tres opciones?"
+  },
+  {
+    "id": "card-25",
+    "category": "leadership",
+    "mode": "collaborative",
+    "title": "La misión de todos",
+    "instructions": "Imaginen que van a poner un puesto de limonada. Hay que preparar la limonada, acomodar la mesa y atender el puesto. Quien guía pregunta qué quiere hacer cada persona. Repartan las tareas y elijan cuál harían primero.",
+    "durationSeconds": 180,
+    "reflection": "¿Cómo decidieron quién haría cada cosa?"
+  },
+  {
+    "id": "card-26",
+    "category": "emotional_intelligence",
+    "mode": "conversation",
+    "title": "El semáforo emocional",
+    "instructions": "Imaginen que se les va el autobús. Hagan una pausa breve (rojo). Digan cómo se sentirían (amarillo) y qué harían después (verde). Por ejemplo, podrían sentir rabia y tomar el siguiente.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué cambió al hacer una pausa antes de decidir?"
+  },
+  {
+    "id": "card-27",
+    "category": "emotional_intelligence",
+    "mode": "conversation",
+    "title": "Una crítica útil",
+    "instructions": "Imagina que alguien te dice «No entendí esta parte de tu explicación». ¿Qué le preguntarías para saber dónde se perdió? Escuchen dos maneras de decirlo.",
+    "durationSeconds": 120,
+    "reflection": "¿Cuál de las preguntas les ayudaría más a mejorar la explicación?"
+  },
+  {
+    "id": "card-28",
+    "category": "emotional_intelligence",
+    "mode": "challenge",
+    "title": "Nombra la emoción",
+    "instructions": "Piensa en una emoción y cuenta una escena en la que alguien podría sentirla, como abrir un regalo inesperado. El grupo dice qué emoción le sugiere la escena. Al final, cuenta cuál tenías en mente.",
+    "durationSeconds": 120,
+    "reflection": "¿Qué detalle de la escena les hizo pensar en una emoción u otra?"
+  },
+  {
+    "id": "card-29",
+    "category": "emotional_intelligence",
+    "mode": "collaborative",
+    "title": "Kit de calma",
+    "instructions": "Imaginen que una torre de bloques se cae justo al poner el último. Cada quien dice qué haría para calmarse, como dejarla un rato o pedir ayuda para volver a armarla. Elijan dos ideas que probarían.",
+    "durationSeconds": 150,
+    "reflection": "¿Qué idea probarías primero en esa situación?"
+  },
+  {
+    "id": "card-30",
+    "category": "emotional_intelligence",
+    "mode": "collaborative",
+    "title": "Cambio de planes",
+    "instructions": "Imaginen que se cancela una salida que esperaban con ganas. Cada persona dice cómo podría sentirse y propone un plan B. Elijan uno juntos.",
+    "durationSeconds": 180,
+    "reflection": "¿Qué les gustaría escuchar al enterarse del cambio?"
+  }
+]
